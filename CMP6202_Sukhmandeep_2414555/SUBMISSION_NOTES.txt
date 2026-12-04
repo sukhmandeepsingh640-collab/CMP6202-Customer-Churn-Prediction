@@ -1,0 +1,10 @@
+IMPORTANT – READ BEFORE SUBMISSION
+
+This is a substantial coursework draft and reproducible code scaffold, not a verified final submission.
+The dataset could not be downloaded/executed in this generation environment. Therefore the report
+does not invent model scores: insert the actual results after running src/train.py. Replace bracketed
+placeholders, review the interpretation, and edit the reflection so it truthfully describes your own
+learning and work. Confirm your university's rules on AI assistance and disclosure.
+
+Student: Sukhmandeep
+Student ID: 2414555
