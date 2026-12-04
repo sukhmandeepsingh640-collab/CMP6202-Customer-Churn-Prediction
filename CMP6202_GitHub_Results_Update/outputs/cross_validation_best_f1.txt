@@ -1,0 +1,2 @@
+Best mean CV F1: 0.629196
+Best parameters: {'model__max_depth': None, 'model__max_features': 'sqrt', 'model__min_samples_leaf': 5, 'model__n_estimators': 100}
